@@ -1,0 +1,17 @@
+{
+  "symbol": "NG=F (美国天然气近月期货)",
+  "analysis_date": "2026-03-06 09:11:43",
+  "current_price": 2.973,
+  "previous_close": 2.917,
+  "change": 0.056,
+  "change_percent": 1.92,
+  "volume": 1483,
+  "rsi": 38.62,
+  "ma5": 2.9526,
+  "ma20": 3.0673,
+  "trend_analysis": "价格跌破20日均线，趋势偏空",
+  "sentiment": "偏空",
+  "high_30d": 7.46,
+  "low_30d": 2.827,
+  "avg_30d": 3.7055
+}

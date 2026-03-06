@@ -1,0 +1,10 @@
+﻿排名,代码,公司名,行业,市值(万亿美元),价格,涨跌幅,PE,股息率,RSI,趋势
+1,AAPL,Apple Inc.,Technology,3.83,$260.29,-0.85%,33.2,40.00%,48.5,偏空
+2,MSFT,Microsoft Corporation,Technology,3.05,$410.68,+1.35%,25.4,90.00%,57.4,偏多
+3,GOOGL,Alphabet Inc.,Communication Services,3.64,$300.88,-0.74%,28.0,28.00%,41.5,偏空
+4,AMZN,Amazon.com Inc.,Consumer Cyclical,2.35,$218.94,+0.98%,30.2,-,74.6,看跌
+5,NVDA,NVIDIA Corporation,Technology,4.46,$183.34,+0.16%,37.3,2.00%,46.1,偏空
+6,TSLA,Tesla Inc.,Consumer Cyclical,1.52,$405.55,-0.10%,372.1,-,42.7,偏空
+7,META,Meta Platforms Inc.,Communication Services,1.67,$660.57,-1.07%,28.4,31.00%,55.3,偏多
+8,LLY,Eli Lilly and Company,Healthcare,0.88,$983.26,-2.02%,42.8,63.00%,38.1,偏空
+9,AVGO,Broadcom Inc.,Technology,1.58,$332.77,+4.80%,66.7,82.00%,51.2,偏多
